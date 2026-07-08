@@ -340,13 +340,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [OpenAI Whisper](https://github.com/openai/whisper) for speech recognition
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) for text extraction
 
-## 📞 Support
-
-- 📧 Email: support@smartrag.com
-- 🐛 Issues: [GitHub Issues](https://github.com/your-repo/smartrag/issues)
-- 📖 Documentation: [Wiki](https://github.com/your-repo/smartrag/wiki)
-- 💬 Discussions: [GitHub Discussions](https://github.com/your-repo/smartrag/discussions)
-
----
-
-**SmartRAG** - Intelligent multimodal document understanding for the modern age. 🚀
